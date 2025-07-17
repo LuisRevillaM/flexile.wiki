@@ -1,3 +1,4 @@
+```ruby
 #!/usr/bin/env ruby
 # Accurate benchmarking script for partial index performance
 # Uses PostgreSQL best practices for reliable measurements
@@ -208,3 +209,4 @@ cleanup(conn)
 conn.close
 
 puts "\n✅ Benchmark complete!"
+```
